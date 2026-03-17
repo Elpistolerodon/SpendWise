@@ -1,0 +1,30 @@
+# --- Database ---
+# Prevent personal financial data from being uploaded
+spendwise.db
+
+# --- Python Virtual Environment ---
+# Each user should create their own environment
+.venv/
+venv/
+env/
+bin/
+lib/
+include/
+
+# --- PyCharm/IDE Settings ---
+# Local IDE configuration
+.idea/
+.vscode/
+
+# --- Python Cache ---
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- Project Specific ---
+output/
